@@ -154,7 +154,7 @@ SADRS/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/DevSharma18/SADRS.git
+git clone https://github.com/ParulYadav01/SADRS.git
 cd SADRS
 ```
 
